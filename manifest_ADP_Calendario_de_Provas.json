@@ -1,0 +1,8 @@
+{
+  "name": "ADP Calendário de Provas",
+  "short_name": "ADP Provas",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#123a57",
+  "background_color": "#ffffff"
+}
