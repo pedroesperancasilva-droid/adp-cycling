@@ -1,0 +1,9 @@
+ADP Cycling - PWA pronta para GitHub Pages
+
+Carregar para a raiz do repositório:
+- index.html
+- manifest.json
+- service-worker.js
+- pasta icons
+
+O ficheiro JSON incluído é a cópia de segurança dos dados e não deve ser publicado se não quiser expor os dados da equipa. A aplicação mantém os dados no navegador; importe a cópia de segurança pela própria aplicação quando necessário.
