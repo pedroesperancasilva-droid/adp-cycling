@@ -1,6 +1,6 @@
 {
-  "name": "ADP Calendário de Provas",
-  "short_name": "ADP Cycling",
+  "name": "Equipa de Ciclismo - Associação Desportiva Palmelense",
+  "short_name": "ADP Ciclismo",
   "description": "Gestão de provas e participações da equipa de ciclismo ADP.",
   "start_url": "./index.html",
   "scope": "./",
